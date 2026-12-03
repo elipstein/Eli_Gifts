@@ -49,6 +49,24 @@ These are the "go look here" prompts. Add to this list whenever a new rabbit hol
 
 ---
 
+## Curated sources to mine
+
+Search these by name each run and pull ideas from them. The seasonal gift guides
+are time-bound — swap in the current year's each holiday season; the retailers are
+evergreen and chosen to match his taste.
+
+**2026 holiday gift guides (refresh yearly):**
+- NYT Wirecutter — Holiday Gift Guide 2026 (tested, practical picks across categories): https://www.nytimes.com/interactive/2026/us/wirecutter-holiday-gift-guide.html
+- New York Magazine *The Strategist* — Best Gift Ideas 2026 (trend-aware, taste-driven): https://nymag.com/strategist/article/best-christmas-gift-ideas-2026.html
+- The Atlantic — Holiday Gift Guide 2026 (cultural, design-leaning): https://www.theatlantic.com/culture/2026/11/holiday-gift-guide-2026/689100/
+
+**Favorite retailers (evergreen):**
+- MoMA Design Store — design-forward objects, clever tools, serveware, art/design gifts: https://store.moma.org
+- Briggs & Riley — premium lifetime-guarantee luggage and travel gear: https://www.briggs-riley.com/
+- Theory11 — luxury playing cards, puzzles, and tabletop games (great for hosting friends): https://theory11.com
+
+---
+
 ## Budget bands
 
 - **Small / stocking-stuffer:** $0–40
