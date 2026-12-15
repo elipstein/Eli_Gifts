@@ -14,6 +14,16 @@ Really likes hosting friends, mostly for meals.
 
 ---
 
+## Keep it varied (read this first)
+
+Recent runs leaned way too hard on a few categories — Sari noticed that **almost everything coming through was cookbooks, air purifiers, or 3D-printing accessories**. Fix that, deliberately:
+
+- Treat **cookbooks, air purifiers / air-quality gadgets, and 3D-printing accessories** as *over-fished*. Suggest at most one of the three across an entire run, and only if it's genuinely standout — it's completely fine to skip all three some weeks.
+- Make **each batch span many different categories** — ideally no two ideas sharing a category.
+- Deliberately pull from under-represented areas: travel gear, hosting & tabletop games, design objects & ceramics, pastry/baking tools, gardening, grooming & recovery, audio/headphones, apparel & everyday-carry, experiences & classes, and Israeli / Levantine cultural items.
+
+---
+
 ## Hard interests (the standing categories)
 
 - **Espresso & coffee** — already has a capable machine (Breville Oracle), so think *accessories and refinement*: bottomless portafilters, dialing-in gear, single-origin/specialty bean subscriptions.
@@ -74,7 +84,7 @@ evergreen and chosen to match his taste.
 - **Splurge:** $150–500
 - **Aspirational** (suggest occasionally, clearly flagged): $500+ — e.g. a pastry course, a new printer
 
-Aim for a spread across bands each run rather than clustering at one end.
+Aim for a spread across bands each run rather than clustering at one end — and, just as important, a spread across *categories* (see "Keep it varied" at the top).
 
 ---
 
@@ -91,3 +101,4 @@ Aim for a spread across bands each run rather than clustering at one end.
 - **No generic / low-effort items** (phone stands, novelty mugs, etc.)
 - No credit cards or financial products (that base is very covered)
 - Nothing diet- or weight-loss-framed
+- **Go light on cookbooks, air purifiers, and 3D-printing accessories** — they're over-represented right now; see "Keep it varied" at the top
