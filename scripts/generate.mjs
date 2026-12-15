@@ -108,9 +108,10 @@ ${noRepeatList}
 # Requirements
 - Every item must be a real, specific product purchasable right now. Use web search to confirm it exists, then give a working buy link and a realistic current price.
 - Do not repeat or near-duplicate anything in the no-repeat list above, and don't propose near-duplicates of each other.
-- Spread the ideas across different categories rather than clustering in one.
+- Spread the ideas across many different categories — ideally no two share a category. Actively avoid clustering on cookbooks, air purifiers / air-quality gadgets, and 3D-printing accessories (those are over-represented right now); include at most one of those three, and only if it is genuinely exceptional.
 - Respect the budget bands and the "things to avoid" in the description above.
 - Prefer a specific model/edition over a generic category (a named grinder, not "an espresso grinder").
+- Output STRICT, valid JSON only. Inside any string value, never use raw double-quotes — if you need quote marks or inch marks, use single quotes or spell it out (e.g. a 10-inch skillet, the 'Pro' edition). Use only straight quotes in the JSON structure itself, never smart/curly quotes.
 
 # Output format
 Return ONLY a JSON array — no prose, no markdown code fences — of objects shaped EXACTLY like:
@@ -194,7 +195,24 @@ function extractJsonArray(raw) {
   if (first !== -1 && last > first) {
     s = s.slice(first, last + 1);
   }
-  return JSON.parse(s);
+  try {
+    return JSON.parse(s);
+  } catch (err) {
+    // Salvage pass: one malformed item (e.g. an unescaped " inside a
+    // description) makes JSON.parse throw and would otherwise discard an entire
+    // paid web-search run. Parse each flat {...} object on its own and keep the
+    // valid ones, dropping only the broken object(s).
+    const chunks = s.match(/\{[^{}]*\}/g) || [];
+    const salvaged = [];
+    for (const chunk of chunks) {
+      try { salvaged.push(JSON.parse(chunk)); } catch { /* skip broken */ }
+    }
+    if (salvaged.length) {
+      console.warn(`JSON.parse failed (${err.message}); salvaged ${salvaged.length} of ${chunks.length} item(s).`);
+      return salvaged;
+    }
+    throw err;
+  }
 }
 
 let ideas;
